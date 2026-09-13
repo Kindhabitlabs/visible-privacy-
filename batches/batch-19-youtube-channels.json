@@ -1,0 +1,140 @@
+{
+  "_note": "Batch 19: YouTube channels bought by PE / growth-equity firms. New industry: 'YouTube channels'. Declined to force Static Media evidence: the only pay/labor complaints found are anecdotal Glassdoor/Indeed employee reviews ('content mill', low freelance rates), not a qualifying Tier B investigative-journalism source, so Static Media ships ownership-only. Considered and rejected: Jellysmack (VC-backed, and its business model buys creator royalty stakes, not company ownership); TheSoul Publishing (no PE/growth-equity backer found); Team Whistle (DAZN -> Eleven Sports -> Aser Ventures is a family investment vehicle, too indirect and not a buyout/rollup holding company); MrBeast/Beast Industries (Vy Capital/Group 1001/Multicoin, not PE).",
+  "firms": [
+    {
+      "firm_id": "prospect-hill-growth-partners",
+      "firm_name": "Prospect Hill Growth Partners (formerly J.W. Childs Associates)",
+      "firm_type": "PE",
+      "headquarters": "Boston, MA",
+      "portfolio_url": "https://www.prospecthillgrowth.com/comoto/",
+      "notes": "J.W. Childs Associates formed the Comoto Holdings platform in 2016, combining its 2015 Cycle Gear investment with a newly acquired majority stake in RevZilla. J.W. Childs later rebranded as Prospect Hill Growth Partners, which has remained Comoto's majority shareholder since. Gemspring Capital made a minority investment in Comoto in June 2026, with Prospect Hill retaining majority control.",
+      "tags": []
+    },
+    {
+      "firm_id": "north-equity",
+      "firm_name": "North Equity",
+      "firm_type": "growth-equity",
+      "headquarters": "Miami, FL",
+      "portfolio_url": "https://recurrent.io",
+      "notes": "Miami-based investment firm that founded Recurrent Ventures in late 2018 and has funded its roll-up of more than 20 digital media and YouTube brands (The Drive, Popular Science, Task & Purpose, Bob Vila, Donut Media, among others).",
+      "tags": []
+    },
+    {
+      "firm_id": "novacap",
+      "firm_name": "Novacap",
+      "firm_type": "PE",
+      "headquarters": "Montreal, Canada",
+      "portfolio_url": "https://novacapcorp.com",
+      "notes": "North American private equity firm. Invested in Static Media in April 2023 through its TMT VI fund (Novacap's third platform acquisition for that fund), partnering to grow Static's portfolio of digital media brands.",
+      "tags": []
+    },
+    {
+      "firm_id": "highmount-capital",
+      "firm_name": "Highmount Capital",
+      "firm_type": "growth-equity",
+      "headquarters": "New York, NY",
+      "portfolio_url": "https://www.highmountcap.com",
+      "notes": "Private investment firm focused on growth-stage and middle-market investments in technology and media. Announced a nine-figure ($100M-$300M) strategic growth-capital partnership with Dude Perfect in April 2024, structured as a long-term, non-controlling financial partnership; Dude Perfect's founders retain operating control.",
+      "tags": []
+    },
+    {
+      "firm_id": "fixated",
+      "firm_name": "Fixated",
+      "firm_type": "holding-company",
+      "headquarters": "Los Angeles, CA",
+      "portfolio_url": "https://www.fixated.com",
+      "notes": "Creator-economy talent management and content production company. Received a $50 million strategic investment from Eldridge Industries in December 2025, then used the backing to acquire the gaming outfit Ellify and, in April 2026, ProSiebenSat.1's North American creator business Studio71, giving Fixated a combined network of more than 1,000 creators.",
+      "tags": []
+    }
+  ],
+  "businesses": [
+    {
+      "business_id": "revzilla",
+      "business_name": "RevZilla",
+      "industry": "YouTube channels",
+      "owning_firm_id": "prospect-hill-growth-partners",
+      "platform_company": "Comoto Holdings (also owns Cycle Gear and J&P Cycles)",
+      "acquisition_date": "2016",
+      "ownership_status": "confirmed",
+      "source_url": "https://www.privateequitywire.co.uk/jw-childs-associates-invests-comoto-holdings/",
+      "last_verified": "2026-09-13",
+      "evidence": [
+        { "tag": "Legal/regulatory", "evidence_tier": "A", "description": "The California Air Resources Board fined Comoto Holdings, Inc. (RevZilla's parent) $1,937,500 in a January 2020 settlement over the sale of non-CARB-exempt aftermarket motorcycle parts in California.", "source_url": "https://ww2.arb.ca.gov/comoto-holdings-inc-settlement", "publish": true }
+      ]
+    },
+    {
+      "business_id": "donut-media",
+      "business_name": "Donut Media",
+      "industry": "YouTube channels",
+      "owning_firm_id": "north-equity",
+      "platform_company": "Recurrent Ventures",
+      "acquisition_date": "2021",
+      "ownership_status": "confirmed",
+      "source_url": "https://www.prnewswire.com/news-releases/recurrent-ventures-acquires-donut-media-the-largest-automotive-brand-on-youtube-301420091.html",
+      "last_verified": "2026-09-13",
+      "evidence": [
+        { "tag": "Financial extraction", "evidence_tier": "B", "description": "Axios reported that layoffs hit Recurrent Ventures, \"the private-equity-backed owner of Popular Science, Saveur and The Drive,\" in November 2023 amid a soft ad market and a CEO change, cutting editorial staff across its brands.", "source_url": "https://www.axios.com/2023/11/13/recurrent-ventures-layoffs", "publish": true }
+      ]
+    },
+    {
+      "business_id": "nicki-swift",
+      "business_name": "Nicki Swift",
+      "industry": "YouTube channels",
+      "owning_firm_id": "novacap",
+      "platform_company": "Static Media",
+      "acquisition_date": "2023",
+      "ownership_status": "confirmed",
+      "source_url": "https://www.prnewswire.com/news-releases/novacap-partners-with-static-media-to-accelerate-growth-of-digital-media-portfolio-301788943.html",
+      "last_verified": "2026-09-13",
+      "evidence": []
+    },
+    {
+      "business_id": "mashed",
+      "business_name": "Mashed",
+      "industry": "YouTube channels",
+      "owning_firm_id": "novacap",
+      "platform_company": "Static Media",
+      "acquisition_date": "2023",
+      "ownership_status": "confirmed",
+      "source_url": "https://www.prnewswire.com/news-releases/novacap-partners-with-static-media-to-accelerate-growth-of-digital-media-portfolio-301788943.html",
+      "last_verified": "2026-09-13",
+      "evidence": []
+    },
+    {
+      "business_id": "looper",
+      "business_name": "Looper",
+      "industry": "YouTube channels",
+      "owning_firm_id": "novacap",
+      "platform_company": "Static Media",
+      "acquisition_date": "2023",
+      "ownership_status": "confirmed",
+      "source_url": "https://www.prnewswire.com/news-releases/novacap-partners-with-static-media-to-accelerate-growth-of-digital-media-portfolio-301788943.html",
+      "last_verified": "2026-09-13",
+      "evidence": []
+    },
+    {
+      "business_id": "dude-perfect",
+      "business_name": "Dude Perfect",
+      "industry": "YouTube channels",
+      "owning_firm_id": "highmount-capital",
+      "platform_company": "",
+      "acquisition_date": "2024",
+      "ownership_status": "minority-stake",
+      "source_url": "https://www.prnewswire.com/news-releases/dude-perfect-and-highmount-capital-announce-partnership-inclusive-of-strategic-growth-capital-302111238.html",
+      "last_verified": "2026-09-13",
+      "evidence": []
+    },
+    {
+      "business_id": "studio71-us",
+      "business_name": "Studio71 US",
+      "industry": "YouTube channels",
+      "owning_firm_id": "fixated",
+      "platform_company": "Fixated (formerly Collective Digital Studio; part of ProSiebenSat.1 from 2015 to April 2026)",
+      "acquisition_date": "2026",
+      "ownership_status": "confirmed",
+      "source_url": "https://www.prosiebensat1.com/en/newsroom/prosiebensat1-sells-its-creator-business-in-north-america-607941",
+      "last_verified": "2026-09-13",
+      "evidence": []
+    }
+  ]
+}

@@ -293,7 +293,7 @@ const output = {
   businesses,
 };
 
-const outPath = join(dirname(fileURLToPath(import.meta.url)), OUTPUT_FILE);
+const outPath = join(dirname(fileURLToPath(import.meta.url)), "..", OUTPUT_FILE);
 await writeFile(outPath, JSON.stringify(output, null, 2) + "\n");
 
 // ── Summary ─────────────────────────────────────────────────────────────────

@@ -1,0 +1,65 @@
+{
+  "_note": "Batch 20: YouTube channels, part 2 (companion to batch-19-youtube-channels.json). 3 new firms + 1 addition to the existing 'general-atlantic' firm record (no new firm row for it). Considered and rejected: Overtime (Blackstone was one of many passive investors -- Bezos, Drake, Liberty Media -- in a growth round, not a controlling PE stake); 100 Thieves (no confirmed PE investor found); LadBible/LBG Media (publicly traded on AIM since Dec 2021, excluded as a public company); Tastemade (Goldman Sachs Growth Equity was one of many VC investors in a minority round; company was acquired by Wonder, a food-delivery firm, in March 2025, not by PE); theChive/Chive Media Group (no PE owner found); Complex Networks/NTWRK (2024 buyer group -- Universal Music Group, Goldman Sachs, Jimmy Iovine's Main Street Advisors -- reads as strategic/media investors, not a controlling PE stake); Fullscreen (Chernin Group's Otter Media JV held it 2014-2018, but AT&T bought out Chernin's stake in 2018 and Fullscreen itself was folded into Ellation and effectively wound down by 2021 -- no longer a live consumer-facing brand, so not added as a business); Wheelhouse Entertainment (Alignment Growth minority stake is real PE, but Wheelhouse is a TV/streaming production company, not a YouTube-first brand -- out of scope for this vertical, not a PE-ownership judgment).",
+  "firms": [
+    {
+      "firm_id": "chernin-group",
+      "firm_name": "The Chernin Group (TCG)",
+      "firm_type": "growth-equity",
+      "headquarters": "Santa Monica, CA",
+      "portfolio_url": "https://tcg.com",
+      "notes": "Media-focused growth investor founded by Peter Chernin. Bought a 51 percent majority stake in Barstool Sports in January 2016 (reported $10-15M valuation) and invested a further $15M in 2018 (valuation over $100M). Diluted to a 36 percent stake when Penn National Gaming bought in during January 2020; Penn took full ownership by 2023 and then sold Barstool back to founder Dave Portnoy for $1 in August 2023, ending Chernin's involvement.",
+      "tags": []
+    },
+    {
+      "firm_id": "aser-ventures",
+      "firm_name": "Aser Ventures",
+      "firm_type": "holding-company",
+      "headquarters": "London, UK",
+      "portfolio_url": "https://www.aser.com",
+      "notes": "Investment holding platform founded by Andrea Radrizzani in 2015, focused on sports and media buyouts (Eleven Sports, Leeds United, and others). Its Eleven Sports subsidiary acquired social-video creative agency Team Whistle outright in 2021. DAZN Group (backed by Len Blavatnik's Access Industries) acquired Eleven Group in full, including Team Whistle, in February 2023, ending Aser's ownership.",
+      "tags": []
+    }
+  ],
+  "businesses": [
+    {
+      "business_id": "barstool-sports",
+      "business_name": "Barstool Sports",
+      "industry": "YouTube channels",
+      "owning_firm_id": "chernin-group",
+      "platform_company": "Barstool Sports, Inc. (majority acquired by Penn National Gaming/Penn Entertainment 2020-2023, then sold back to founder Dave Portnoy for $1 in August 2023)",
+      "acquisition_date": "2016",
+      "ownership_status": "former",
+      "source_url": "https://variety.com/2016/biz/news/barstool-sports-chernin-group-1201674497/",
+      "last_verified": "2026-09-13",
+      "evidence": [
+        { "tag": "Labor", "evidence_tier": "B", "description": "The Daily Beast reported in September 2018 a pattern of workplace sexual harassment and targeted online harassment campaigns tied to Barstool Sports' staff and culture, dating to the period of Chernin Group's majority ownership; Bloomberg separately reported CEO Erika Nardini's public defense of the company against the allegations the same month.", "source_url": "https://www.bloomberg.com/news/articles/2018-09-27/barstool-sports-ceo-defends-website-against-harassment-claims", "publish": true }
+      ]
+    },
+    {
+      "business_id": "team-whistle",
+      "business_name": "Team Whistle (Whistle Sports)",
+      "industry": "YouTube channels",
+      "owning_firm_id": "aser-ventures",
+      "platform_company": "Team Whistle (creative agency and YouTube network arm of Eleven Sports/Eleven Group; DAZN Group acquired Eleven Group, including Team Whistle, in February 2023)",
+      "acquisition_date": "2021",
+      "ownership_status": "former",
+      "source_url": "https://www.sportsvideo.org/2021/03/30/eleven-sports-acquires-team-whistle-for-more-globalized-content/",
+      "last_verified": "2026-09-13",
+      "evidence": []
+    },
+    {
+      "business_id": "vox",
+      "business_name": "Vox",
+      "industry": "YouTube channels",
+      "owning_firm_id": "general-atlantic",
+      "platform_company": "Vox Media, Inc. (also owns Polygon, The Verge, SB Nation, Eater, New York Magazine, and Group Nine's NowThis, Thrillist and The Dodo)",
+      "acquisition_date": "2014",
+      "ownership_status": "confirmed",
+      "source_url": "https://www.themiddlemarket.com/news/general-atlantic-takes-minority-stake-in-vox-media",
+      "last_verified": "2026-09-13",
+      "evidence": [
+        { "tag": "Financial extraction", "evidence_tier": "B", "description": "The Writers Guild of America East reported that Vox Media laid off 18 percent of the unionized staff at Vox.com in January 2025, the latest in a string of rounds that also hit Thrillist, Eater and PS in the prior weeks; Deadline reported a fifth round of layoffs in six months when Vox Media sold Polygon in May 2025.", "source_url": "https://deadline.com/2025/06/vox-media-wga-east-ratify-contract-thrillist-the-dodo-1236444509/", "publish": true }
+      ]
+    }
+  ]
+}
